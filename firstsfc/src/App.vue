@@ -4,6 +4,7 @@
   <my-profile/>
   <comment-form/>
   <comment/>
+  <rest-api/> 
   
 </template>
 
